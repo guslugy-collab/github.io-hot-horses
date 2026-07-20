@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Маршруты и расписание — Hot Horses · Архыз</title><meta name="description" content="Интерактивная карта маршрутов Архыза и расписание ближайших групповых выездов 2026 года."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@300;400;500;600;700;800&family=Unbounded:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/styles.css"></head><body>
+<div id="glow"></div><div id="progress"></div>
+<!-- PRELOADER -->
+<div id="loader">
+  <div class="load-mark">
+    <svg viewBox="0 0 100 100">
+      <circle class="lm-ring" cx="50" cy="50" r="47" fill="none" stroke="var(--gold)" stroke-width="1.4"/>
+      <g class="lm-disc"><circle cx="50" cy="50" r="39" fill="var(--gold)"/><g transform="translate(17.5 15.2) scale(0.132)"><path d="M0 464L0 316.9C0 208.5 68.3 111.8 170.5 75.6L340.2 15.5c21.4-7.6 43.8 8.3 43.8 30.9 0 11-5.5 21.2-14.6 27.3L336 96c48.1 0 91.2 29.8 108.1 74.9l48.6 129.5c11.8 31.4 4.1 66.8-19.6 90.5-16 16-37.8 25.1-60.5 25.1l-3.4 0c-26.1 0-50.9-11.6-67.6-31.7l-32.3-38.7c-11.7 4.1-24.2 6.4-37.3 6.4l-.1 0c-6.3 0-12.5-.5-18.6-1.5-3.6-.6-7.2-1.4-10.7-2.3l0 0c-28.9-7.8-53.1-26.8-67.8-52.2-4.4-7.7-14.2-10.3-21.9-5.8s-10.3 14.2-5.8 21.9c24 41.5 68.3 70 119.3 71.9l47.2 70.8c4 6.1 6.2 13.2 6.2 20.4 0 20.3-16.5 36.8-36.8 36.8L48 512c-26.5 0-48-21.5-48-48z" fill="var(--ink)"/></g></g>
+    </svg>
+  </div>
+  <div class="load-word"><span>Hot&nbsp;Horses</span></div>
+  <div class="load-bar"><span></span></div>
+</div><header id="header"><div class="wrap nav"><a href="index.html" class="brand" aria-label="Hot Horses"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="var(--gold)"/><g transform="translate(15.6 13) scale(0.14)"><path d="M0 464L0 316.9C0 208.5 68.3 111.8 170.5 75.6L340.2 15.5c21.4-7.6 43.8 8.3 43.8 30.9 0 11-5.5 21.2-14.6 27.3L336 96c48.1 0 91.2 29.8 108.1 74.9l48.6 129.5c11.8 31.4 4.1 66.8-19.6 90.5-16 16-37.8 25.1-60.5 25.1l-3.4 0c-26.1 0-50.9-11.6-67.6-31.7l-32.3-38.7c-11.7 4.1-24.2 6.4-37.3 6.4l-.1 0c-6.3 0-12.5-.5-18.6-1.5-3.6-.6-7.2-1.4-10.7-2.3l0 0c-28.9-7.8-53.1-26.8-67.8-52.2-4.4-7.7-14.2-10.3-21.9-5.8s-10.3 14.2-5.8 21.9c24 41.5 68.3 70 119.3 71.9l47.2 70.8c4 6.1 6.2 13.2 6.2 20.4 0 20.3-16.5 36.8-36.8 36.8L48 512c-26.5 0-48-21.5-48-48z" fill="var(--ink)"/></g></svg><span>Hot Horses<small>Архыз · Кавказ</small></span></a><nav class="menu" id="menu"><a href="index.html">Главная</a><a href="tury.html">Туры</a><a href="marshruty.html" class="active">Маршруты</a><a href="prozhivanie.html">Проживание</a><a href="galereya.html">Галерея</a><a href="o-nas.html">О нас</a><a href="kontakty.html">Контакты</a><a href="kontakty.html" class="nav-cta">Забронировать</a></nav><button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button></div></header><main class="page-body"><section class="subhero"><div class="hero-media" id="heroMedia"><div class="hero-slide is-active" style="background-image:url('https://images.unsplash.com/photo-1432149697948-900013ba3087?auto=format&fit=crop&q=80&w=1920')"></div></div><div class="hero-scrim"></div><div class="hero-grain"></div><div class="wrap subhero-inner"><span class="crumbs"><a href="index.html">Главная</a> <span>·</span> Маршруты</span><h1 class="subhero-title"><span class="line"><span>Карта маршрутов</span></span><span class="line"><span><em>и расписание</em></span></span></h1><p class="subhero-sub">Больше сорока направлений в горах Архыза и ближайшие даты групповых выездов 2026 года. Наведите на маршрут — увидите, где он спрятан в горах.</p><div class="subhero-cta"><a href="tury.html" class="btn btn-gold">Смотреть туры <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></section><section class="routes" id="routes">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Карта приключений</span>
+      <h2>Куда доскачем <em>вместе</em></h2>
+      <p>Наведите на маршрут — и увидите, где он спрятан в горах Архыза. Больше сорока направлений, от часовых прогулок до вершин.</p>
+    </div>
+    <div class="routes-inner reveal d1">
+      <div class="routes-list" id="routesList">
+        <div class="route-item active" data-r="r1"><span class="rnum">01</span><h4>Софийские водопады</h4><span class="rprice">6 800 ₽</span></div>
+        <div class="route-item" data-r="r2"><span class="rnum">02</span><h4>Софийские озёра</h4><span class="rprice">15 000 ₽</span></div>
+        <div class="route-item" data-r="r3"><span class="rnum">03</span><h4>Озеро Любви</h4><span class="rprice">15 000 ₽</span></div>
+        <div class="route-item" data-r="r4"><span class="rnum">04</span><h4>Пик Смирнова</h4><span class="rprice">10 000 ₽</span></div>
+        <div class="route-item" data-r="r5"><span class="rnum">05</span><h4>Марухское ущелье</h4><span class="rprice">тур</span></div>
+        <div class="route-item" data-r="r6"><span class="rnum">06</span><h4>Слияние рек</h4><span class="rprice">4 000 ₽</span></div>
+        <div class="route-item" data-r="r7"><span class="rnum">07</span><h4>Дуккинские озёра</h4><span class="rprice">8 000 ₽</span></div>
+        <div class="route-item" data-r="r8"><span class="rnum">08</span><h4>Гора Джисса</h4><span class="rprice">5 000 ₽</span></div>
+      </div>
+      <div class="map-stage" id="mapStage">
+        <svg viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <radialGradient id="mgbg" cx="50%" cy="34%" r="82%"><stop offset="0" stop-color="#164a42"/><stop offset="1" stop-color="#0a1c16"/></radialGradient>
+            <linearGradient id="mglake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43a68f"/><stop offset="1" stop-color="#1b5c52"/></linearGradient>
+            <linearGradient id="mgpeak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c5749"/><stop offset="1" stop-color="#112a22"/></linearGradient>
+          </defs>
+          <rect width="500" height="400" fill="url(#mgbg)"/>
+          <!-- topographic contours -->
+          <g stroke="#2f6b5e" fill="none" opacity=".26" stroke-width="1">
+            <path d="M-10 90 Q120 60 250 96 T520 84"/>
+            <path d="M-10 150 Q130 118 260 156 T520 140"/>
+            <path d="M-10 214 Q120 184 250 220 T520 206"/>
+            <path d="M-10 280 Q140 250 260 286 T520 270"/>
+            <path d="M-10 340 Q120 314 250 346 T520 332"/>
+          </g>
+          <!-- distance rings from base -->
+          <g fill="none" stroke="#C9A86A" opacity=".09" stroke-dasharray="2 6">
+            <circle cx="250" cy="358" r="112"/><circle cx="250" cy="358" r="184"/><circle cx="250" cy="358" r="256"/>
+          </g>
+          <!-- rivers -->
+          <g fill="none" stroke="#3f9d8b" stroke-width="2.6" opacity=".5" stroke-linecap="round">
+            <path d="M380 150 Q350 212 300 244 Q272 268 250 300"/>
+            <path d="M150 252 Q196 278 250 300"/>
+            <path d="M250 300 Q253 342 236 400"/>
+          </g>
+          <!-- mountains -->
+          <g>
+            <path d="M40 320 L92 248 L146 320 Z" fill="url(#mgpeak)"/>
+            <path d="M92 248 L79 268 L87 264 L92 276 L99 264 L106 268 Z" fill="#dcece7"/>
+            <path d="M92 248 L92 320" stroke="#0f2820" stroke-width="1" opacity=".45"/>
+          </g>
+          <path d="M248 152 L300 80 L352 152 Z" fill="#173a31" opacity=".85"/>
+          <path d="M300 80 L288 102 L296 98 L300 110 L305 98 L312 102 Z" fill="#cfe4de" opacity=".9"/>
+          <g>
+            <path d="M310 160 L384 40 L458 160 Z" fill="url(#mgpeak)"/>
+            <path d="M384 40 L363 80 L376 74 L384 92 L393 74 L406 80 Z" fill="#eaf4f0"/>
+            <path d="M384 40 L384 160" stroke="#0f2820" stroke-width="1" opacity=".45"/>
+          </g>
+          <!-- waterfall peak (Софийские водопады) -->
+          <g>
+            <path d="M78 152 L120 92 L162 152 Z" fill="url(#mgpeak)"/>
+            <g stroke="#cfeee6" stroke-width="2" opacity=".85" fill="none" stroke-linecap="round">
+              <path d="M112 150 q-3 12 0 24 q3 10 0 22"/>
+              <path d="M120 150 q3 12 0 24 q-3 10 0 22"/>
+              <path d="M128 150 q-2 12 1 24 q2 10 -1 20"/>
+            </g>
+          </g>
+          <!-- lakes -->
+          <ellipse cx="200" cy="96" rx="37" ry="17" fill="url(#mglake)" stroke="#63c6ad" stroke-width="1" opacity=".95"/>
+          <ellipse cx="300" cy="126" rx="26" ry="13" fill="url(#mglake)" stroke="#63c6ad" stroke-width="1" opacity=".95"/>
+          <ellipse cx="330" cy="226" rx="31" ry="15" fill="url(#mglake)" stroke="#63c6ad" stroke-width="1" opacity=".95"/>
+          <g stroke="#c6f0e5" opacity=".5" stroke-linecap="round" fill="none">
+            <path d="M184 94 h22 M192 101 h16"/>
+            <path d="M291 124 h16 M296 131 h10"/>
+            <path d="M317 224 h22 M324 231 h12"/>
+          </g>
+          <!-- gorge ridges (Марухское ущелье) -->
+          <g fill="none" stroke="#2c6459" stroke-width="1.4" opacity=".55">
+            <path d="M108 208 Q140 250 150 302"/>
+            <path d="M198 206 Q166 250 156 302"/>
+          </g>
+          <g fill="#173a2d"><g transform="translate(52 336) scale(1.0)"><path d="M0 2 l-7 16 h14 z"/><path d="M0 -6 l-5 12 h10 z"/><path d="M0 18 v6" stroke="#0f2820" stroke-width="1.4"/></g><g transform="translate(80 344) scale(0.85)"><path d="M0 2 l-7 16 h14 z"/><path d="M0 -6 l-5 12 h10 z"/><path d="M0 18 v6" stroke="#0f2820" stroke-width="1.4"/></g><g transform="translate(112 340) scale(0.9)"><path d="M0 2 l-7 16 h14 z"/><path d="M0 -6 l-5 12 h10 z"/><path d="M0 18 v6" stroke="#0f2820" stroke-width="1.4"/></g><g transform="translate(300 348) scale(0.85)"><path d="M0 2 l-7 16 h14 z"/><path d="M0 -6 l-5 12 h10 z"/><path d="M0 18 v6" stroke="#0f2820" stroke-width="1.4"/></g><g transform="translate(336 340) scale(0.95)"><path d="M0 2 l-7 16 h14 z"/><path d="M0 -6 l-5 12 h10 z"/><path d="M0 18 v6" stroke="#0f2820" stroke-width="1.4"/></g><g transform="translate(438 314) scale(0.9)"><path d="M0 2 l-7 16 h14 z"/><path d="M0 -6 l-5 12 h10 z"/><path d="M0 18 v6" stroke="#0f2820" stroke-width="1.4"/></g><g transform="translate(462 296) scale(0.8)"><path d="M0 2 l-7 16 h14 z"/><path d="M0 -6 l-5 12 h10 z"/><path d="M0 18 v6" stroke="#0f2820" stroke-width="1.4"/></g><g transform="translate(30 300) scale(0.8)"><path d="M0 2 l-7 16 h14 z"/><path d="M0 -6 l-5 12 h10 z"/><path d="M0 18 v6" stroke="#0f2820" stroke-width="1.4"/></g></g>
+          <!-- route connectors -->
+          <g><path class="rline on" id="line-r1" d="M250 358 L120 140"/><path class="rline" id="line-r2" d="M250 358 L200 90"/><path class="rline" id="line-r3" d="M250 358 L300 120"/><path class="rline" id="line-r4" d="M250 358 L380 80"/><path class="rline" id="line-r5" d="M250 358 L150 240"/><path class="rline" id="line-r6" d="M250 358 L250 300"/><path class="rline" id="line-r7" d="M250 358 L330 220"/><path class="rline" id="line-r8" d="M250 358 L90 300"/></g>
+          <!-- active halo -->
+          <circle id="mapHalo" cx="120" cy="140" r="7" fill="none" stroke="#C9A86A" stroke-width="2.4"/>
+          <!-- base camp -->
+          <g>
+            <path d="M236 360 L250 338 L264 360 Z" fill="rgba(201,168,106,.16)" stroke="#C9A86A" stroke-width="2"/>
+            <path d="M250 338 L250 326 L264 331 L250 336" fill="#C9A86A"/>
+            <text x="250" y="382" text-anchor="middle" font-family="Manrope,sans-serif" font-size="10.5" fill="#C9A86A" letter-spacing="1.5">БАЗА</text>
+          </g>
+          <!-- pins -->
+          <g stroke="#eaf1ec" stroke-width="2.2"><circle class="map-pin on" id="p-r1" data-x="24" data-y="35" cx="120" cy="140" r="6.5" fill="#C9A86A"/><circle class="map-pin" id="p-r2" data-x="40" data-y="22" cx="200" cy="90" r="6.5" fill="#8FC6B9"/><circle class="map-pin" id="p-r3" data-x="60" data-y="30" cx="300" cy="120" r="6.5" fill="#8FC6B9"/><circle class="map-pin" id="p-r4" data-x="76" data-y="20" cx="380" cy="80" r="6.5" fill="#8FC6B9"/><circle class="map-pin" id="p-r5" data-x="30" data-y="60" cx="150" cy="240" r="6.5" fill="#8FC6B9"/><circle class="map-pin" id="p-r6" data-x="50" data-y="75" cx="250" cy="300" r="6.5" fill="#8FC6B9"/><circle class="map-pin" id="p-r7" data-x="66" data-y="55" cx="330" cy="220" r="6.5" fill="#8FC6B9"/><circle class="map-pin" id="p-r8" data-x="18" data-y="75" cx="90" cy="300" r="6.5" fill="#8FC6B9"/></g>
+          <!-- compass -->
+          <g transform="translate(454 46)" opacity=".85">
+            <circle r="15" fill="none" stroke="#C9A86A" stroke-width="1" opacity=".5"/>
+            <path d="M0 -13 L4 2 L0 -1 L-4 2 Z" fill="#C9A86A"/>
+            <path d="M0 13 L3 0 L0 1 L-3 0 Z" fill="#7fae9f"/>
+            <text x="0" y="-17" text-anchor="middle" font-size="8" fill="#C9A86A" font-family="Manrope,sans-serif">С</text>
+          </g>
+        </svg>
+        <div class="map-label on" id="lbl-r1" style="left:24%;top:35%">Софийские водопады</div>
+        <div class="map-label" id="lbl-r2" style="left:40%;top:22%">Софийские озёра</div>
+        <div class="map-label" id="lbl-r3" style="left:60%;top:30%">Озеро Любви</div>
+        <div class="map-label" id="lbl-r4" style="left:76%;top:20%">Пик Смирнова</div>
+        <div class="map-label" id="lbl-r5" style="left:30%;top:60%">Марухское ущелье</div>
+        <div class="map-label" id="lbl-r6" style="left:50%;top:75%">Слияние рек</div>
+        <div class="map-label" id="lbl-r7" style="left:66%;top:55%">Дуккинские озёра</div>
+        <div class="map-label" id="lbl-r8" style="left:18%;top:75%">Гора Джисса</div>
+      </div>
+    </div>
+  </div>
+</section><section class="sched light-sec" id="sched">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Расписание · 2026</span>
+      <h2>Ближайшие <em>групповые</em> туры</h2>
+      <p>Даты фиксированы, места ограничены. Выберите подходящую и забронируйте — менеджер свяжется, чтобы обсудить детали.</p>
+    </div>
+    <div class="sched-filters" id="schedFilters">
+      <button class="sfil active" data-s="all">Все</button>
+      <button class="sfil" data-s="free">Есть места</button>
+      <button class="sfil" data-s="winter">Зима</button>
+      <button class="sfil" data-s="summer">Лето</button>
+    </div>
+    <div class="sched-list" id="schedList"></div>
+  </div>
+</section></main><footer><div class="wrap"><div class="foot-top"><div class="foot-brand"><a href="index.html" class="brand"><svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="var(--gold)"/><g transform="translate(15.6 13) scale(0.14)"><path d="M0 464L0 316.9C0 208.5 68.3 111.8 170.5 75.6L340.2 15.5c21.4-7.6 43.8 8.3 43.8 30.9 0 11-5.5 21.2-14.6 27.3L336 96c48.1 0 91.2 29.8 108.1 74.9l48.6 129.5c11.8 31.4 4.1 66.8-19.6 90.5-16 16-37.8 25.1-60.5 25.1l-3.4 0c-26.1 0-50.9-11.6-67.6-31.7l-32.3-38.7c-11.7 4.1-24.2 6.4-37.3 6.4l-.1 0c-6.3 0-12.5-.5-18.6-1.5-3.6-.6-7.2-1.4-10.7-2.3l0 0c-28.9-7.8-53.1-26.8-67.8-52.2-4.4-7.7-14.2-10.3-21.9-5.8s-10.3 14.2-5.8 21.9c24 41.5 68.3 70 119.3 71.9l47.2 70.8c4 6.1 6.2 13.2 6.2 20.4 0 20.3-16.5 36.8-36.8 36.8L48 512c-26.5 0-48-21.5-48-48z" fill="var(--ink)"/></g></svg><span>Hot Horses<small>Архыз · Кавказ</small></span></a><p>Клуб приключений. Групповые конные туры и отдых в горах Архыза с 2018 года.</p></div><div class="foot-col"><h5>Туры</h5><a href="tury.html">Групповые</a><a href="tury.html">Спецтуры</a><a href="tury.html">Зимние</a><a href="tury.html">Однодневные</a></div><div class="foot-col"><h5>Активности</h5><a href="tury.html">Джипинг</a><a href="marshruty.html">Маршруты</a><a href="prozhivanie.html">Проживание</a><a href="galereya.html">Галерея</a></div><div class="foot-col"><h5>Связь</h5><a href="kontakty.html">Забронировать</a><a href="kontakty.html">Контакты</a><a href="kontakty.html">Сотрудничество</a><a href="o-nas.html">Вопрос‑ответ</a></div></div><div class="foot-bar"><small>© 2026 Клуб приключений Hot Horses · Реестровый номер В031‑00161‑00/05468442. В реестре операторов персональных данных: 26‑26‑054798.</small><span style="font-family:'Cormorant',serif;font-style:italic;color:var(--gold);font-size:1.1rem">Кавказ через ушки лошади</span></div></div></footer>
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <div class="modal-bg" data-close></div>
+  <div class="modal-card">
+    <button class="modal-close" data-close aria-label="Закрыть"><svg viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <h3 id="modalTitle">Забронировать тур</h3>
+    <p id="modalSub">Оставьте заявку — менеджер свяжется с вами, чтобы обсудить детали.</p>
+    <form id="modalForm" novalidate>
+      <div class="field"><label>Имя</label><input type="text" name="name" placeholder="Как к вам обращаться" required></div>
+      <div class="field"><label>Телефон / мессенджер</label><input type="text" name="phone" placeholder="+7 ___ ___‑__‑__" required></div>
+      <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;background:var(--ember);color:#fff">Отправить заявку</button>
+    </form>
+    <div class="form-ok" id="modalOk">
+      <div class="ok-ring"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg></div>
+      <h3>Готово!</h3><p>Мы свяжемся с вами совсем скоро.</p>
+    </div>
+  </div>
+</div>
+<script src="assets/app.js"></script></body></html>
